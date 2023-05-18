@@ -20,4 +20,5 @@ set the random seed:
 RANDOM_SEED:  42
 ### Base result
 Genetic algorithm is completed: 1.326 s
+
 Windows in shedule: 83
