@@ -19,6 +19,17 @@ MAX_COLORS: 36
 set the random seed:
 RANDOM_SEED:  42
 ### Base result
-Genetic algorithm is completed: 1.326 s
 
-Windows in shedule: 83
+| Config | MAX_GENERATION | Computation Time | N windows | 
+|:——————:|:——————————————:|:————————————————:|:—————————:|
+|Base     |  100          | 1.326 s          | 83/31     |
+
+### All test results
+| Config    | MAX_GENERATION | Computation Time | N windows | Best Fitness |
+|:—————————:|:——————————————:|:————————————————:|:—————————:|:————————————:|
+|Base       |  100           | 1.347 s          | 83/39     |    20.0      |
+|:—————————:|:——————————————:|:————————————————:|:—————————:|:————————————:|
+|First test |  200           | 2.575 s          | 83/39     |   20.0       |
+|:—————————:|:——————————————:|:————————————————:|:—————————:|:————————————:|
+|Second test|  300           | 3.936 s          | 83/39     |   20.0       |
+|:—————————:|:——————————————:|:————————————————:|:—————————:|:————————————:|
