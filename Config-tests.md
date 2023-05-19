@@ -66,17 +66,17 @@ MAX_COLORS: 23
 set the random seed:
 RANDOM_SEED:  42
 
-## Base result
+## Results
 
 | Config | MAX_GENERATION | Computation Time | N windows |  Best Fitness |
 |:------:|:--------------:|:----------------:|:---------:|:-------------:|
-|Base    |  100           | 1.508 s          | 77/8      | 22.0          |
+|Base    |  100           | 1.508 s          | 77/12     | 22.0          |
 
 ### Experiment with MAX_GENERATION
 
 | Config    | MAX GENERATIONS| Computation Time | N windows | Best Fitness |
 |:---------:|:--------------:|:----------------:|:---------:|:------------:|
-|Base       |  100           | 1.288 s          | 77/12     |   22.0       |
+|Base       |  100           | 1.508 s          | 77/12     |   22.0       |
 |First test |  200           | 3.059 s          | 77/11     |   21.0       |
 |Second test|  300           | 4.578 s          | 77/11     |   21.0       |
 
@@ -86,7 +86,7 @@ MAX_GENERATION: 100
 
 | Config    | POPULATION SIZE| Computation Time | N windows | Best Fitness |
 |:---------:|:--------------:|:----------------:|:---------:|:------------:|
-|Base       |  100           | 1.288 s          | 77/12     |   22.0       |
+|Base       |  100           | 1.508 s          | 77/12     |   22.0       |
 |First test |  200           | 3.155 s          | 77/13     |   21.0       |
 |Second test|  300           | 4.642 s          | 77/15     |   21.0       |
 
@@ -129,3 +129,28 @@ MAX_GENERATION: 100
 |Base       |  100           | 1.554 s          | 29/4      |    22.0      |
 |First test |  200           | 3.298 s          | 29/8      |    21.0      |    
 |Second test|  300           | 4.752 s          | 29/12     |    21.0      |
+
+
+
+
+C1 = test without 8:00 - 9:30 results MAX_COLORS: 23
+
+C2 = test without 8:00 - 9:30 and 17:20 - 18:50 results
+
+| Config | MAX_GENERATION | Max Population | Computation Time | N windows |  Best Fitness |
+|:------:|:--------------:|:--------------:|:----------------:|:---------:|:-------------:|
+|Base    |  100           | 100            | 1.508 s          | 77/12     |   22.0        |
+|Base    |  200           | 100            | 3.059 s          | 77/11     |   21.0        |
+|Base    |  300           | 100            | 4.578 s          | 77/11     |   21.0        |
+|Base    |  100           | 200            | 3.155 s          | 77/13     |   21.0        |
+|Base    |  100           | 300            | 4.642 s          | 77/15     |   21.0        |
+|C1      |  100           | 100            | 1.488 s          | 53/12     |    22.0       |
+|C1      |  200           | 100            | 2.969 s          | 53/5      |   21.0        |
+|C1      |  300           | 100            | 4.437 s          | 53/5      |   21.0        |
+|C1      |  100           | 200            | 3.128 s          | 53/11     |    21.0       |
+|C1      |  100           | 300            | 4.745 s          | 53/13     |   21.0        |
+|C2      |  100           | 100            | 1.554 s          | 29/4      |   22.0        |
+|C2      |  200           | 100            | 2.971 s          | 29/2      |   21.0        |
+|C2      |  300           | 100            | 4.429 s          | 29/3      |   21.0        |
+|C2      |  100           | 200            | 3.298 s          | 29/8      |    21.0       | 
+|C2      |  100           | 300            | 4.752 s          | 29/12     |    21.0       |
