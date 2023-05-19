@@ -66,11 +66,11 @@ MAX_COLORS: 23
 set the random seed:
 RANDOM_SEED:  42
 
-## Results
-
 C1 = test without 8:00 - 9:30 results MAX_COLORS: 23
 
 C2 = test without 8:00 - 9:30 and 17:20 - 18:50 results
+
+## Results
 
 | Config | MAX_GENERATION | Max Population | Computation Time | N windows |  Best Fitness |
 |:------:|:--------------:|:--------------:|:----------------:|:---------:|:-------------:|
