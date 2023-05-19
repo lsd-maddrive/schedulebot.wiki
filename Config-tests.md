@@ -66,7 +66,7 @@ MAX_COLORS: 23
 set the random seed:
 RANDOM_SEED:  42
 
-C1 = test without 8:00 - 9:30 results MAX_COLORS: 23
+C1 = test without 8:00 - 9:30 results 
 
 C2 = test without 8:00 - 9:30 and 17:20 - 18:50 results
 
