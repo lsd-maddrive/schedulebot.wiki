@@ -1,4 +1,4 @@
-### Base config
+### Base config for 1 week
 problem constants:
 HARD_CONSTRAINT_PENALTY: 10  - the penalty factor for a hard-constraint violation
 
