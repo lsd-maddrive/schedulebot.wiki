@@ -18,74 +18,31 @@ MAX_COLORS: 23
 
 set the random seed:
 RANDOM_SEED:  42
+ 
+C1 = test without 8:00 - 9:30 results MAX_COLORS: 23
 
-## Base result
+C2 = test without 8:00 - 9:30 and 17:20 - 18:50 results
 
-| Config | MAX_GENERATION | Computation Time | N windows |  Best Fitness |
-|:------:|:--------------:|:----------------:|:---------:|:-------------:|
-|Base    |  100           | 1.347 s          | 83/39     |    20.0       |
+## Results
 
-### Experiment with MAX_GENERATION
-|   Config   | MAX_GENERATION | Computation Time | N windows |  Best Fitness |
-|:----------:|:--------------:|:----------------:|:---------:|:-------------:|
-|Base        |  100           | 1.347 s          | 83/39     |    20.0       |
-|First test  |  200           | 2.575 s          | 83/39     |   20.0        |
-|Second test |  300           | 3.936 s          | 83/39     |   20.0        |
+| Config | MAX_GENERATION | Max Population | Computation Time | N windows |  Best Fitness |
+|:------:|:--------------:|:--------------:|:----------------:|:---------:|:-------------:|
+|Base    |  100           | 100            | 1.347 s          | 83/39     |    20.0       |
+|Base    |  200           | 100            | 2.575 s          | 83/39     |    20.0       |
+|Base    |  300           | 100            | 3.936 s          | 83/39     |    20.0       |
+|Base    |  100           | 200            | 2.65 s           | 83/13     |    21.0       |
+|Base    |  100           | 300            | 3.947 s          | 83/40     |    19.0       |
+|C1      |  100           | 100            | 1.288 s          | 59/12     |    19.0       |
+|C1      |  200           | 100            | 2.568 s          | 59/12     |    18.0       |
+|C1      |  300           | 100            | 3.905 s          | 59/11     |    18.0       |
+|C1      |  100           | 200            | 2.635 s          | 59/6      |    18.0       |
+|C1      |  100           | 300            | 4.069 s          | 59/19     |    19.0       |
+|C2      |  100           | 100            | 1.301 s          | 35/15     |    19.0       |
+|C2      |  200           | 100            | 2.59 s           | 35/17     |    18.0       |
+|C2      |  300           | 100            | 3.819 s          | 35/17     |    18.0       |
+|C2      |  100           | 200            | 2.644 s          | 35/6      |    19.0       |
+|C2      |  100           | 300            | 3.948 s          | 35/11     |    19.0       |
 
-
-### Experiment with POPULATION_SIZE
-
-MAX_GENERATION: 100
-
-| Config    | POPULATION_SIZE| Computation Time | N windows | Best Fitness |
-|:---------:|:--------------:|:----------------:|:---------:|:------------:|
-|Base       |  100           | 1.347 s          | 83/39     |    20.0      |
-|First test |  200           |  2.65 s          | 83/13     |    21.0      |    
-|Second test|  300           | 3.947 s          | 83/40     |   19.0       |
-
-
-
-## test without 8:00 - 9:30 results 
-
-### Experiment with MAX_GENERATION
-
-MAX_COLORS: 23
-
-| Config    | MAX GENERATIONS| Computation Time | N windows | Best Fitness |
-|:---------:|:--------------:|:----------------:|:---------:|:------------:|
-|Base       |  100           | 1.288 s          | 59/12     |    19.0      |
-|First test |  200           | 2.568 s          | 59/12     |   18.0       |
-|Second test|  300           | 3.905 s          | 59/11     |   18.0       |
-
-### Experiment with POPULATION SIZE
-
-MAX_GENERATION: 100
-
-| Config    | POPULATION SIZE| Computation Time | N windows | Best Fitness |
-|:---------:|:--------------:|:----------------:|:---------:|:------------:|
-|Base       |  100           | 1.288 s          | 59/12     |    19.0      |
-|First test |  200           |  2.635 s         | 59/6      |    18.0      |    
-|Second test|  300           | 4.069 s          | 59/19     |   19.0       |
-
-## test without 8:00 - 9:30 and 17:20 - 18:50 results
-
-### Experiment with MAX GENERATIONS
-
-| Config    | MAX GENERATIONS| Computation Time | N windows | Best Fitness |
-|:---------:|:--------------:|:----------------:|:---------:|:------------:|
-|Base       |  100           | 1.301 s          | 35/15     |    19.0      |
-|First test |  200           | 2.59 s           | 35/17     |   18.0       |
-|Second test|  300           | 3.819 s          | 35/17     |   18.0       |
-
-### Experiment with POPULATION SIZE
-
-MAX_GENERATION: 100
-
-| Config    | POPULATION SIZE| Computation Time | N windows | Best Fitness |
-|:---------:|:--------------:|:----------------:|:---------:|:------------:|
-|Base       |  100           | 1.301 s          | 35/15     |    19.0      |
-|First test |  200           |  2.644 s         | 35/6      |    18.0      |    
-|Second test|  300           | 3.948 s          | 35/11     |   19.0       |
 
 # Base config for 2 week
 
