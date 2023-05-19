@@ -135,7 +135,7 @@ MAX_GENERATION: 100
 
 ## test without 8:00 - 9:30 results 
 
-## Experiment with MAX_GENERATION
+### Experiment with MAX_GENERATION
 
 | Config    | MAX GENERATIONS| Computation Time | N windows | Best Fitness |
 |:---------:|:--------------:|:----------------:|:---------:|:------------:|
