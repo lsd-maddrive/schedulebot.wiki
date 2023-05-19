@@ -18,13 +18,12 @@ MAX_COLORS: 23
 
 set the random seed:
 RANDOM_SEED:  42
+
 ### Base result
 
 | Config | MAX_GENERATION | Computation Time | N windows |  Best Fitness |
-
-|:——————:|:——————————————:|:————————————————:|:—————————:|:—————————————:|
-
-|Base     |  100          | 1.508 s          | 77/8     | 22.0           |
+|:------:|:--------------:|:----------------:|:---------:|:-------------:|
+|Base    |  100           | 1.508 s          | 77/8      | 22.0          |
 
 ### All test results
 | Config    | MAX_GENERATION | Computation Time | N windows | Best Fitness |
